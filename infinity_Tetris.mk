@@ -12,10 +12,10 @@ TARGET_AVB_DISABLE_DM_VERITY := true
 # Inherit from Tetris device
 $(call inherit-product, device/nothing/Tetris/device.mk)
 
-# Inherit common LineageOS configuration.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit common InfinityX configuration.
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_Tetris
+PRODUCT_NAME := infinity_Tetris
 PRODUCT_DEVICE := Tetris
 PRODUCT_BRAND := Nothing
 PRODUCT_MANUFACTURER := Nothing
@@ -32,3 +32,12 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceName=$(DEVICE_CODENAME) \
     SystemDevice=$(DEVICE_CODENAME) \
     SystemName=$(DEVICE_CODENAME)
+
+# Maintainer Name
+INFINITY_MAINTAINER := "Samakshhhh"
+
+# Whether the device supports Fingerprint On Display
+TARGET_HAS_UDFPS := true
+
+# Whether Including Google Apps
+WITH_GAPPS := true
